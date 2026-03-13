@@ -1,0 +1,120 @@
+@import "@fontsource/sora/400.css";
+@import "@fontsource/sora/600.css";
+@import "@fontsource/sora/700.css";
+@import "@fontsource/teko/500.css";
+@import "@fontsource/teko/600.css";
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Sora", "Segoe UI", sans-serif;
+  --font-display: "Teko", "Arial Narrow", sans-serif;
+  --color-ink: #050816;
+  --color-panel: #0b1424;
+  --color-panel-strong: #101d34;
+  --color-line: rgba(255, 255, 255, 0.08);
+  --color-glow: #00c8ff;
+  --color-goal: #38ef7d;
+  --color-yellow-card: #ffd64d;
+  --color-red-card: #ff4d61;
+  --color-primary: #16d5ff;
+  --color-warning: #ff9f43;
+}
+
+:root {
+  color-scheme: light;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-width: 320px;
+  background: #ececec;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  font-family: var(--font-sans);
+  background: #ececec;
+  color: #151515;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+button {
+  touch-action: manipulation;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+#app {
+  min-height: 100vh;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(0, 0, 0, 0.04);
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(0, 0, 0, 0.18);
+  border-radius: 999px;
+}
+
+.glass-panel {
+  background:
+    linear-gradient(180deg, rgba(16, 29, 52, 0.86) 0%, rgba(8, 17, 32, 0.96) 100%);
+  backdrop-filter: blur(18px);
+}
+
+.hairline {
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.field-shell {
+  border-radius: 1.15rem;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  background: rgba(8, 16, 29, 0.82);
+  padding: 0.95rem 1rem;
+  transition:
+    border-color 160ms ease,
+    background-color 160ms ease,
+    box-shadow 160ms ease;
+}
+
+.field-shell:focus-within {
+  border-color: rgba(22, 213, 255, 0.75);
+  box-shadow: 0 0 0 3px rgba(22, 213, 255, 0.16);
+}
+
+.screen-shell {
+  margin: 0 auto;
+  width: 100%;
+  max-width: 30rem;
+  padding: 1rem 1rem 5rem;
+}
+
+@media (min-width: 640px) {
+  .screen-shell {
+    max-width: 44rem;
+    padding: 1.5rem 1.5rem 6rem;
+  }
+}
